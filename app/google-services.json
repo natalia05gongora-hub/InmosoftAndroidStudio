@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449144189359",
+    "project_id": "inmosoft-3ef69",
+    "storage_bucket": "inmosoft-3ef69.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449144189359:android:5a77e689f778529dd87f5a",
+        "android_client_info": {
+          "package_name": "com.example.inmosoftapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIsOOm7epx9pj8hLAsNE1mOpLFMRzo8gM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
